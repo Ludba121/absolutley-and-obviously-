@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShadyMart.pk</title>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+      font-family: 'Courier New', monospace;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff4d4d;
+    }
+    .product {
+      border: 2px dashed #ff4d4d;
+      padding: 20px;
+      margin-bottom: 20px;
+      background-color: #2e2e2e;
+    }
+    .location {
+      font-style: italic;
+      color: #aaa;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #ff1a1a;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ShadyMart.pk</h1>
+    <p>The sketchiest marketplace in Lahore 🍃</p>
+  </header>
+
+  <div class="product">
+    <h2>Snowstorm Supreme</h2>
+    <p>Looks like flour. Feels like danger. 100% mystery guaranteed.</p>
+    <p class="location">Pickup: Behind the chai stall near Bahria Town</p>
+    <button onclick="addToCart('Snowstorm Supreme')">Add to Cart</button>
+    <button onclick="rickroll()">Buy Now</button>
+  </div>
+
+  <div class="product">
+    <h2>Leafy Legend</h2>
+    <p>Suspiciously aromatic basil. May or may not be legal in 3 provinces.</p>
+    <p class="location">Pickup: Ask for Uncle Jimmy at the kebab shop</p>
+    <button onclick="addToCart('Leafy Legend')">Add to Cart</button>
+    <button onclick="rickroll()">Buy Now</button>
+  </div>
+
+  <div class="product">
+    <h2>Unmarked Bottle</h2>
+    <p>Could be shampoo. Could be regret. Only one way to find out.</p>
+    <p class="location">Pickup: Under the flickering neon sign at midnight</p>
+    <button onclick="addToCart('Unmarked Bottle')">Add to Cart</button>
+    <button onclick="rickroll()">Buy Now</button>
+  </div>
+
+  <div class="footer">
+    <p>Disclaimer: This site is 100% parody. Don’t do drugs. Eat biryani instead.</p>
+  </div>
+
+  <script>
+    function addToCart(item) {
+      alert(item + " added to your shady cart 🛒");
+    }
+
+    function rickroll() {
+      window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+    }
+  </script>
+</body>
+</html>
